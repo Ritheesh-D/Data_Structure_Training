@@ -7,7 +7,6 @@ class Solution {
                 (y == Integer.MAX_VALUE / 10 && rev > 7)) {
                 return 0;
             }
-
             if (y < Integer.MIN_VALUE / 10 ||
                 (y == Integer.MIN_VALUE / 10 && rev < -8)) {
                 return 0;
