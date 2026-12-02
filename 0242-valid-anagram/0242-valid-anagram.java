@@ -7,8 +7,8 @@ class Solution {
         char[] b=t.toCharArray();
         Arrays.sort(a);
         Arrays.sort(b);
-        String fr=new String(a);
-        String se=new String(b);
+        String fr=new String(a).toLowerCase();
+        String se=new String(b).toLowerCase();
         if(fr.equals(se)){
             return true;
         }
