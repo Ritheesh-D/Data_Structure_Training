@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0724-find-pivot-index) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
@@ -93,4 +96,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
