@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0704-binary-search) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
