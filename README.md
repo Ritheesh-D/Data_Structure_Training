@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0724-find-pivot-index) |
 | [1470-shuffle-the-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1480-running-sum-of-1d-array) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
+| [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 ## Two Pointers
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0203-remove-linked-list-elements) |
+| [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0876-middle-of-the-linked-list) |
 ## Union-Find
 |  |
@@ -114,4 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0203-remove-linked-list-elements) |
+## Design
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
