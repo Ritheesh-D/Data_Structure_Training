@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0066-plus-one) |
+| [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Hash Table
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
