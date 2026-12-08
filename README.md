@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0704-binary-search](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0724-find-pivot-index) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0930-binary-subarrays-with-sum) |
 ## Two Pointers
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Binary Search
 |  |
