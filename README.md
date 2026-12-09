@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
