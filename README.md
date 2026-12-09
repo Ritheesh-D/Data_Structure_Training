@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0876-middle-of-the-linked-list) |
 ## String
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
