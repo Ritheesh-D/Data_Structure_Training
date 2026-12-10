@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0930-binary-subarrays-with-sum) |
 | [1470-shuffle-the-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1480-running-sum-of-1d-array) |
+| [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 | [1732-find-the-highest-altitude](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/2574-left-and-right-sum-differences) |
 ## Prefix Sum
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0930-binary-subarrays-with-sum) |
 | [1370-increasing-decreasing-string](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1370-increasing-decreasing-string) |
+| [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 ## Two Pointers
 |  |
 | ------- |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
+| [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 ## Hash Function
 |  |
 | ------- |
@@ -164,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
+## Data Stream
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 <!---LeetCode Topics End-->
