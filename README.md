@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0930-binary-subarrays-with-sum) |
 | [1470-shuffle-the-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1470-shuffle-the-array) |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
 | [1480-running-sum-of-1d-array](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1480-running-sum-of-1d-array) |
 | [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 | [1732-find-the-highest-altitude](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1732-find-the-highest-altitude) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0203-remove-linked-list-elements) |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0876-middle-of-the-linked-list) |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
 ## Union-Find
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
 ## Hash Function
 |  |
@@ -170,5 +173,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
 | [1656-design-an-ordered-stream](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1656-design-an-ordered-stream) |
+## Stack
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
