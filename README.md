@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0066-plus-one) |
+| [0202-happy-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0242-valid-anagram) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0541-reverse-string-ii) |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0202-happy-number) |
 ## Divide and Conquer
 |  |
 | ------- |
