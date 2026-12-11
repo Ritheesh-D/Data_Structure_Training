@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0322-coin-change) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0704-binary-search](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0706-design-hashmap) |
@@ -187,4 +188,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/1472-design-browser-history) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0322-coin-change) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Ritheesh-D/Data_Structure_Training/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
